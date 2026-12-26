@@ -43,9 +43,21 @@ Led by [Xiao Huang](https://www4.comp.polyu.edu.hk/~xiaohuang/), we study how AI
   </tr>
 </table>
 
+## Knowledge Graphs
+
+See [Error-Aware and Contrastive Knowledge Graph Learning](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-learning.html#methods) for tutorials and datasets. Each ZIP contains the Python 3.14 project edition.
+
+| Project | What it does | Code |
+| --- | --- | :---: |
+| [**AEKE**](https://github.com/DEEP-PolyU/AEKE) | Ranks doubtful facts and predicts missing entities using optional entity attributes. | [ZIP](https://github.com/DEEP-PolyU/AEKE/releases/download/project-v1/AEKE.zip "Download AEKE.zip") |
+| [**NORAN**](https://github.com/DEEP-PolyU/NORAN) | Predicts relations between entities, including those unseen during training. | [ZIP](https://github.com/DEEP-PolyU/NORAN/releases/download/project-v1/NORAN.zip "Download NORAN.zip") |
+| [**HamQA**](https://github.com/DEEP-PolyU/HamQA_TheWebConf23) | Combines text and multi-hop graph paths to answer multiple-choice questions. | [ZIP](https://github.com/DEEP-PolyU/HamQA_TheWebConf23/releases/download/project-v1/HamQA.zip "Download HamQA.zip") |
+| [**KnowGPT**](https://github.com/DEEP-PolyU/KnowGPT) | Selects graph evidence and prompt formats for language models. | [ZIP](https://github.com/DEEP-PolyU/KnowGPT/releases/download/project-v1/KnowGPT.zip "Download KnowGPT.zip") |
+| [**KAEL**](https://github.com/DEEP-PolyU/KAEL_WSDM23) | Combines detector rankings to prioritize facts for expert review. | [ZIP](https://github.com/DEEP-PolyU/KAEL_WSDM23/releases/download/project-v1/KAEL.zip "Download KAEL.zip") |
+| [**CAGED**](https://github.com/DEEP-PolyU/CAGED_CIKM22) | Uses contrastive learning to flag potentially incorrect triples. | [ZIP](https://github.com/DEEP-PolyU/CAGED_CIKM22/releases/download/project-v1/CAGED.zip "Download CAGED.zip") |
+
 ## Graph learning and applications
 
-- **Knowledge graphs.** [KAEL](https://github.com/DEEP-PolyU/KAEL_WSDM23) flags questionable facts. [HamQA](https://github.com/DEEP-PolyU/HamQA_TheWebConf23) answers questions by following multiple links in a graph.
 - **Recommender systems.** [GDL4LLM](https://huachzhou.github.io/graph_language.github.io/) treats paths through a graph as sentences. We apply this idea to [user–item graphs](https://www4.comp.polyu.edu.hk/~xiaohuang/publications.html#p023) to predict what people might like.
 - **AI for education.** [Slides2MindMap](https://github.com/YZWANG02/Slides2MindMap) turns slides into concept maps. [K-Cube](https://www4.comp.polyu.edu.hk/~xiaohuang/research.html#education) connects courses through prerequisites.
 - **Mathematical reasoning.** [RV-Bench](https://github.com/DEEP-PolyU/RV-Bench) tests whether models can solve familiar problems with new numbers.
@@ -53,7 +65,7 @@ Led by [Xiao Huang](https://www4.comp.polyu.edu.hk/~xiaohuang/), we study how AI
 <details>
 <summary><strong>Earlier work on knowledge graphs and network embeddings</strong></summary>
 
-- **Question answering and graph refinement** &nbsp; [KEQA](https://github.com/DEEP-PolyU/KEQA_WSDM19) · [CAGED](https://github.com/DEEP-PolyU/CAGED_CIKM22) · [LLM4EA](https://github.com/chensyCN/llm4ea_official)
+- **Question answering and graph refinement** &nbsp; [KEQA](https://github.com/DEEP-PolyU/KEQA_WSDM19) · [LLM4EA](https://github.com/chensyCN/llm4ea_official)
 - **Attributed networks** &nbsp; [AANE](https://github.com/DEEP-PolyU/AANE_Python) (includes BlogCatalog and Flickr) · [FeatWalk](https://github.com/DEEP-PolyU/FeatWalk_AAAI19) · [GraphRNA](https://github.com/DEEP-PolyU/GraphRNA_KDD19)
 
 </details>
