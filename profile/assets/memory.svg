@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 118" width="140" height="118" role="img">
+  <title>Retrieving a conversation in time</title>
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#279bef"/><stop offset="1" stop-color="#2856ac"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#d2e9ff"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#2856ac" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="70" cy="59" r="49" stroke="none" fill="#279bef" opacity=".105"/>
+    <path d="M16 32h6m-3-3v6m100 51h6m-3-3v6" stroke="#279bef"/>
+    <circle cx="112" cy="17" r="2.6" stroke="#279bef" stroke-width="1.6"/>
+    <path d="M43 31Q102 -7 112 54M24 65Q30 110 84 99" stroke="#4b9dd5" stroke-width="1.8" stroke-dasharray="2 5"/>
+    <path fill="url(#paper)" d="M53 23h43q8 0 8 8v17q0 8-8 8h-4l-2 10-12-10H53q-8 0-8-8V31q0-8 8-8Z"/>
+    <path d="M58 33h31m-31 9h19" stroke="#70aee7" stroke-width="3"/>
+    <path fill="url(#paint)" stroke="#2262b6" d="M31 43h39q9 0 9 9v21q0 9-9 9H49L35 92V82h-4q-9 0-9-9V52q0-9 9-9Z"/>
+    <path stroke="#fff" stroke-width="5.5" d="M37 62h.1m11 0h.1m11 0h.1"/>
+    <circle cx="89" cy="76" r="22" fill="#b5dcff" stroke="none"/>
+    <circle cx="91" cy="74" r="21.5" fill="url(#paper)"/>
+    <path d="M91 61v13l9 5" stroke-width="3"/>
+    <circle cx="91" cy="74" r="2" fill="#2856ac"/>
+    <circle cx="108" cy="36" r="3" fill="#6fc6fc" stroke="white" stroke-width="1.4"/>
+  </g>
+</svg>

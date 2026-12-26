@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 118" width="140" height="118" role="img">
+  <title>Checking a database query</title>
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#9473f1"/><stop offset="1" stop-color="#5b42b6"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#e6dfff"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#5b42b6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="70" cy="59" r="49" stroke="none" fill="#9473f1" opacity=".105"/>
+    <path d="M16 32h6m-3-3v6m100 51h6m-3-3v6" stroke="#9473f1"/>
+    <circle cx="112" cy="17" r="2.6" stroke="#9473f1" stroke-width="1.6"/>
+    <path stroke="#906ade" stroke-dasharray="2 5" d="M20 66c8 37 48 42 83 23M95 24q19 5 19 31"/>
+    <path fill="url(#paper)" d="M28 33v47c0 18 64 18 64 0V33Z"/>
+    <path fill="url(#paint)" d="M28 33v16c0 18 64 18 64 0V33Z"/>
+    <path d="M28 65c0 18 64 18 64 0"/>
+    <ellipse cx="60" cy="33" rx="32" ry="13" fill="url(#paper)"/>
+    <path stroke="white" stroke-width="3.8" d="M39 52h.1m8 2h.1"/>
+    <path stroke="#9273ea" stroke-width="3.8" d="M39 68h.1m8 2h.1M39 83h.1m8 2h.1"/>
+    <circle cx="92" cy="74" r="23" fill="url(#paint)" stroke="#ece7ff" stroke-width="3"/>
+    <path d="m81 74 7 7 14-15" stroke="white" stroke-width="4.7"/>
+    <path d="M102 40h7m-3.5-3.5v7" stroke="#9273ea"/>
+    <circle cx="21" cy="60" r="3" fill="#9881eb" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 118" width="140" height="118" role="img">
+  <title>Following links between documents</title>
+  <defs>
+    <linearGradient id="paint" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#13bca7"/><stop offset="1" stop-color="#087671"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#c2f4ea"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#087671" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="70" cy="59" r="49" stroke="none" fill="#13bca7" opacity=".105"/>
+    <path d="M16 32h6m-3-3v6m100 51h6m-3-3v6" stroke="#13bca7"/>
+    <circle cx="112" cy="17" r="2.6" stroke="#13bca7" stroke-width="1.6"/>
+    <path d="M36 70l32-43 39 45-17 24-46-4Z" stroke="#36ada6" stroke-dasharray="3 4"/>
+    <path d="M34 70l35-14 33 20M70 30l-1 26-6 32" stroke-width="3.5"/>
+    <g fill="url(#paper)">
+      <path d="M54 12h23l10 10v19a4 4 0 0 1-4 4H54a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4Z"/>
+      <path d="M77 12v10h10"/>
+      <path d="M22 54h20l10 10v22a4 4 0 0 1-4 4H22a4 4 0 0 1-4-4V58a4 4 0 0 1 4-4Z"/>
+      <path d="M42 54v10h10"/>
+      <path d="M94 55h19a4 4 0 0 1 4 4v27a4 4 0 0 1-4 4H90a4 4 0 0 1-4-4V63Z"/>
+    </g>
+    <path d="M59 27h17m-17 8h11M26 70h17m-17 8h10m58-9h15m-15 8h11" stroke="#28b3a6" stroke-width="2.6"/>
+    <circle cx="69" cy="58" r="10" fill="url(#paint)" stroke="white"/>
+    <circle cx="61" cy="90" r="7" fill="url(#paint)" stroke="white"/>
+    <circle cx="101" cy="42" r="4.5" fill="#30c4b5" stroke="#dbfaf3"/>
+    <circle cx="34" cy="40" r="3" fill="#0a887e" stroke="#dbfaf3"/>
+  </g>
+</svg>
